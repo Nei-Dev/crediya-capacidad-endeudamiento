@@ -1,0 +1,1 @@
+Lambda para evaluar la capacidad de endeudamiento de un usuario con respecto a una solicitud de crédito. Responde a un evento SQS y envía mensaje a cola SQS con el resultado;
